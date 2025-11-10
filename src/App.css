@@ -1,38 +1,64 @@
-.App {
-  text-align: center;
+/* Facebook-like styles */
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #1c1e21;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.facebook-blue {
+  background-color: #1877f2 !important;
+  color: white !important;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+.facebook-bg {
+  background-color: #f0f2f5 !important;
+}
+
+.white-bg {
+  background-color: white !important;
+}
+
+.shadow {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+.rounded {
+  border-radius: 8px !important;
+}
+
+.feed-item {
+  margin-bottom: 16px;
+}
+
+.story-item {
+  min-width: 100px;
+  margin-right: 8px;
+}
+
+.post-content {
+  padding: 16px;
+}
+
+.create-post-input {
+  border-radius: 20px !important;
+  background-color: #f0f2f5 !important;
+}
+
+.ad-item {
+  margin-bottom: 16px;
+}
+
+.contact-item {
+  padding: 8px 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .left-sidebar, .right-sidebar {
+    display: none;
   }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+  .feed {
+    margin: 0 16px;
   }
 }
